@@ -21,3 +21,7 @@
 - v2.0 — добавлен столбец «Категория».
 
 Проверка автоматизации GitHub Actions.
+
+## Канбан-доска GitHub Projects
+
+[Открыть доску проекта](https://github.com/users/KGRDV-A/projects/1/views/1)
